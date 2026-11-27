@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Заметки</h1>
+
+    <form id="note-form">
+        <p>
+            <label for="note-title">Заголовок</label><br>
+            <input type="text" id="note-title" maxlength="80">
+        </p>
+        <p>
+            <label for="note-text">Текст заметки</label><br>
+            <textarea id="note-text" rows="4" cols="50"></textarea>
+        </p>
+        <p>
+            <label for="note-priority">Приоритет</label><br>
+            <select id="note-priority">
+                <option value="low">Низкий</option>
+                <option value="normal" selected>Обычный</option>
+                <option value="high">Высокий</option>
+            </select>
+        </p>
+        <button type="submit">Добавить заметку</button>
+    </form>
+
+    <p id="status"></p>
+
+    <h2>Сохранённые заметки</h2>
+    <ul id="note-list"></ul>
+
+    <script src="./main.js" defer></script>
+</body>
+</html>

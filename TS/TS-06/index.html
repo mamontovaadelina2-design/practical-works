@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Каталог товаров</h1>
+
+    <p>
+        <label for="json-input">JSON с товарами</label><br>
+        <textarea id="json-input"></textarea>
+    </p>
+
+    <button type="button" id="import-button">Импортировать</button>
+    <button type="button" id="save-button">Сохранить в localStorage</button>
+
+    <p id="status"></p>
+
+    <ul id="product-list"></ul>
+
+    <script src="./dist/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.site-header {
+  padding: 16px;
+  border-bottom: 1px solid #cccccc;
+}
+
+.site-nav a {
+  margin-right: 12px;
+}
+
+.hero-section,
+.program-section,
+.venue-section {
+  margin-bottom: 24px;
+}
+
+.hero-image {
+  max-width: 100%;
+}
+
+.program-item {
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cccccc;
+}
+
+.site-footer {
+  padding: 16px;
+  border-top: 1px solid #cccccc;
+}
